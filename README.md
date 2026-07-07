@@ -14,7 +14,10 @@ read updates/events, and get contact + directions.
 
 ## Run it
 
-Requires Node 18+ and the **Expo Go** app on your phone (App Store / Play Store).
+Requires **Node 20+** (Expo SDK 54) and the **Expo Go** app on your phone (App Store / Play Store).
+
+> If you use nvm-windows: `nvm install 20.19.4 && nvm use 20.19.4`. Node 18 will fail with
+> `configs.toReversed is not a function`.
 
 ```bash
 cd wtown-marina-app
